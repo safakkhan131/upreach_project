@@ -1,0 +1,38 @@
+.growth_container{
+    display:block;
+    width: 100%;
+}
+.growth_container .multiple_box{
+    display:block;
+    border: 2px solid black;
+}
+.multiple_box  .describe{
+    width:auto;
+    padding: 0rem 2rem;
+    text-align: center;
+}
+
+.growth_container .multiple_box .box{
+    text-align: center;
+    width:auto;
+    border: 2px solid black;
+    
+}
+@media screen and (min-width:756px){
+   .growth_container .multiple_box{
+    display:flex;
+    width:auto;
+    flex-wrap:wrap;
+    gap: 20px;
+    flex: 1 1 48%;
+    border: 2px solid black;
+} 
+}
+@media screen and (min-width:992px){
+    .growth_container .multiple_box{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        flex: 1 1 32%;
+    }
+}

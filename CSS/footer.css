@@ -1,0 +1,82 @@
+
+.footer{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    margin: auto;
+}
+
+.footer .container2 .footer_links{
+    display: flex;
+    justify-content:space-between;
+    width: 40%;
+}
+.footer .container2 .footer_links .link{
+    list-style: none;
+}
+
+
+.footer>*{
+    margin-bottom: 1.5rem;
+}
+.footer .container2>*{
+    margin-bottom: 1.5rem;
+}
+.footer .container2 .info>*{
+    margin-bottom: 0.7rem;
+}
+.footer .container2 .footer_links .link>*{
+    margin-bottom: 1rem;
+}
+
+.footer .container3>*{
+    margin-bottom: 1rem;
+}
+
+.footer .container2 form{
+    display:block;
+    width: 100%;
+} 
+.footer .container2 form  div input{
+    width: 100%;
+}
+.footer .container2 form  button{
+    width: 100%;
+}
+
+.footer .container3{
+    display: block;
+    
+}
+@media screen and (min-width:798px){
+    .footer .container2{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+    
+    .footer .container2 .footer_para{
+width:20rem ;
+    }
+    .footer .container2 form{
+    display: flex;
+    flex-direction:row;
+    }
+
+
+    .footer .container3{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+@media screen and(max-width:798px){
+.footer .container2{
+        display:flex;
+        flex-direction: column;
+    }
+    
+}
